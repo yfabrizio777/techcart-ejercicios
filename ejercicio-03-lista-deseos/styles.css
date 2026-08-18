@@ -1,0 +1,74 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+  color: #222;
+  background-color: #f4f4f4;
+}
+
+header {
+  max-width: 900px;
+  margin: 0 auto 24px;
+  text-align: center;
+}
+
+#contador {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 16px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.tarjeta {
+  position: relative;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.tarjeta h2 {
+  margin-top: 0;
+  padding-right: 35px;
+  font-size: 20px;
+}
+
+.precio {
+  font-size: 18px;
+  font-weight: bold;
+  color: #176b3a;
+}
+
+.categoria {
+  color: #666;
+}
+
+.btn-deseo {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 4px 7px;
+  border: 1px solid #c62828;
+  border-radius: 50%;
+  color: #c62828;
+  background-color: white;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.btn-deseo.seleccionado {
+  color: #d50000;
+  background-color: #ffe8e8;
+}
