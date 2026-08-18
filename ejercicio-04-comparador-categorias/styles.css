@@ -1,0 +1,60 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: Arial, sans-serif;
+  color: #222;
+  background-color: #f4f4f4;
+}
+
+.contenedor {
+  max-width: 650px;
+  margin: 30px auto;
+  text-align: center;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  background-color: #1769aa;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.estado {
+  margin-top: 24px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  background-color: white;
+}
+
+.cargando {
+  border-color: #d49b00;
+  background-color: #fff8dc;
+}
+
+.error {
+  border-color: #c62828;
+  background-color: #ffebee;
+}
+
+.error button {
+  background-color: #c62828;
+}
+
+.listo {
+  border-color: #2e7d32;
+  background-color: #edf7ed;
+  text-align: left;
+}
